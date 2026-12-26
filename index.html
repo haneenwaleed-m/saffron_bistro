@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saffron Bistro serves fresh Mediterranean dishes crafted daily with local ingredients. Explore our menu and book your table today.">
+  <title>Saffron Bistro | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Saffron<span>Bistro</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index2.html">Menu</a></li>
+          <li><a href="index3.html">About</a></li>
+          <li><a href="index4.html">Reservation</a></li>
+          <li><a href="index5.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Fresh Mediterranean Flavors, Made Daily</h1>
+        <p>Experience warm hospitality, seasonal dishes, and hand-crafted desserts in the heart of Alexandria.</p>
+        <div class="hero-actions">
+          <a href="index2.html" class="btn btn-primary">Explore Menu</a>
+          <a href="index4.html" class="btn btn-secondary">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2 class="section-title">Signature Dishes</h2>
+      <div class="grid-3">
+        <article class="card">
+          <img src="images/lemon herb salmon.webp" alt="Grilled Mediterranean salmon with lemon herb sauce">
+          <div class="card-body">
+            <h3>Lemon Herb Salmon</h3>
+            <p>Wild-caught salmon fillet grilled with rosemary, garlic, and roasted seasonal vegetables.</p>
+            <span class="price">$18.00</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/spiced lamb kofta.webp" alt="Slow-cooked spiced lamb kofta platter">
+          <div class="card-body">
+            <h3>Spiced Lamb Kofta</h3>
+            <p>Hand-rolled lamb skewers served with saffron rice, tahini sauce, and warm flatbread.</p>
+            <span class="price">$16.50</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/grilled halloumi salad.webp" alt="Fresh grilled halloumi salad with pomegranate">
+          <div class="card-body">
+            <h3>Grilled Halloumi Salad</h3>
+            <p>Golden halloumi cheese over crisp greens, cherry tomatoes, cucumber, and pomegranate glaze.</p>
+            <span class="price">$12.00</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>2026 Saffron Bistro. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index2.html">Menu</a>
+        <a href="index4.html">Reservations</a>
+        <a href="index5.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

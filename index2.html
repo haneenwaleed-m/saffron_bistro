@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the Saffron Bistro menu featuring starters, main courses, desserts, and fresh drinks.">
+  <title>Saffron Bistro | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">Saffron<span>Bistro</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index2.html" class="active">Menu</a></li>
+          <li><a href="index3.html">About</a></li>
+          <li><a href="index4.html">Reservation</a></li>
+          <li><a href="index5.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="section container">
+    <h1 class="page-title">Our Menu</h1>
+    <p class="page-subtitle">Filter by category to find your next favorite dish.</p>
+
+    <div class="filter-bar" role="group" aria-label="Menu categories">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Main Courses</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+    </div>
+
+    <div class="grid-3" id="menuGrid">
+      <article class="card menu-item" data-category="starters">
+        <img src="images/roasted garlic hummus.webp" alt="Creamy hummus with olive oil and warm pita bread">
+        <div class="card-body">
+          <h3>Roasted Garlic Hummus</h3>
+          <p>Smooth chickpea dip topped with olive oil, paprika, and toasted pine nuts.</p>
+          <span class="price">$7.50</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="starters">
+        <img src="images/grilled halloumi salad.webp" alt="Fresh grilled halloumi salad with pomegranate">
+        <div class="card-body">
+          <h3>Grilled Halloumi Salad</h3>
+          <p>Crisp greens, halloumi slices, cherry tomatoes, and pomegranate dressing.</p>
+          <span class="price">$12.00</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="mains">
+        <img src="images/lemon herb salmon.webp" alt="Grilled Mediterranean salmon with lemon herb sauce">
+        <div class="card-body">
+          <h3>Lemon Herb Salmon</h3>
+          <p>Grilled salmon fillet served with roasted baby potatoes and asparagus.</p>
+          <span class="price">$18.00</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="mains">
+        <img src="images/spiced lamb kofta.webp" alt="Slow-cooked spiced lamb kofta platter">
+        <div class="card-body">
+          <h3>Spiced Lamb Kofta</h3>
+          <p>Char-grilled lamb skewers with saffron rice, tahini, and pickled onions.</p>
+          <span class="price">$16.50</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="desserts">
+        <img src="images/pistachio baklava.webp" alt="Crispy pistachio baklava layered with honey syrup">
+        <div class="card-body">
+          <h3>Pistachio Baklava</h3>
+          <p>Flaky phyllo pastry filled with roasted pistachios and orange blossom honey.</p>
+          <span class="price">$6.50</span>
+        </div>
+      </article>
+      <article class="card menu-item" data-category="desserts">
+        <img src="images/honey saffron cheesecake.webp" alt="Saffron and honey baked cheesecake slice">
+        <div class="card-body">
+          <h3>Honey Saffron Cheesecake</h3>
+          <p>Creamy baked cheesecake infused with saffron and drizzled with raw honey.</p>
+          <span class="price">$8.00</span>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>2026 Saffron Bistro. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index2.html">Menu</a>
+        <a href="index4.html">Reservations</a>
+        <a href="index5.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
